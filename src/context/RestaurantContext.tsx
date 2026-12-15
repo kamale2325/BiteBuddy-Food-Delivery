@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useState, useMemo, useEffect } from 'react';
+import React, { createContext, useContext, useState, useMemo } from 'react';
 import { Restaurant, MenuItem } from '../types';
 import { MOCK_RESTAURANTS } from '../data/mockData';
 
